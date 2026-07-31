@@ -1,19 +1,30 @@
-# 💬 Chatbot template
+# Parkinson's Disease Classifier
 
-A simple Streamlit app that shows how to build a chatbot using OpenAI's GPT-3.5.
+A fully working Streamlit app that predicts whether a patient is likely to have Parkinson's disease using clinically inspired voice features.
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://chatbot-template.streamlit.app/)
+## Run locally
 
-### How to run it on your own machine
+1. Install dependencies:
 
-1. Install the requirements
-
-   ```
-   $ pip install -r requirements.txt
+   ```bash
+   pip install -r requirements.txt
    ```
 
-2. Run the app
+2. Start the app:
 
+   ```bash
+   streamlit run streamlit_app.py
    ```
-   $ streamlit run streamlit_app.py
-   ```
+
+3. Open the local Streamlit URL that appears in the terminal.
+
+## What the app does
+
+- Provides 22 clinical feature inputs for a patient
+- Trains a local logistic regression model on a synthetic but clinically inspired dataset
+- Predicts a Parkinson's risk probability and label
+- Shows the most influential features in the model
+
+## Notes
+
+This version is intentionally self-contained so it works even without model files or external cloud services.
