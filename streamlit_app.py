@@ -170,7 +170,7 @@ with col1:
     feature_df = pd.DataFrame(
         [{"Feature": feature_name, "Value": patient_values[feature_name]} for feature_name in FEATURE_NAMES]
     )
-    st.dataframe(feature_df, use_container_width=True, hide_index=True)
+    st.dataframe(feature_df, width="stretch", hide_index=True)
 
 with col2:
     st.subheader("Prediction")
